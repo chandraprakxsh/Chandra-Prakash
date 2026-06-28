@@ -1,0 +1,17 @@
+{
+  "outDir": "./src/framer",
+  "components": {
+    "EnvelopeForm": "https://framer.com/m/Envelope-Form-AqQ5nt.js@G5bctUSBVaEBAuzMLkUA",
+    "Lightspeed": "https://framer.com/m/Lightspeed-o3LM.js@LDifcJbnX2IvcgG0JuMw",
+    "Starsfield": "https://framer.com/m/Starsfield-UhGa.js@VdF4tAULTvni9KF3QJRw",
+    "InteractiveBook": "https://framer.com/m/InteractiveBook-xGXc.js@uLOYl8huI2w4XDdONaRK",
+    "ScrollIcon": "https://framer.com/m/ScrollIcon-kcl63q.js@QbSiYs7OTAywUGMWsnNt",
+    "Dock": "https://framer.com/m/Dock-tc8R.js@cS363DtFAgtMtAbRC5P4",
+    "FloatingFrame": "https://framer.com/m/FloatingFrame-pOKY.js@ak20rx29JgcigE7AAwdd",
+    "StickerDrag": "https://framer.com/m/StickerDrag-prod-r765zV.js",
+    "ArcText": "https://framer.com/m/ArcText-1-4rqodz.js@etj0dZfFQ8H59tH98Mz8",
+    "RollingCardContainer": "https://framer.com/m/Rolling-card-container-ti0Q.js@5uynXO20NjfWAu4rYAZo",
+    "BadHandwriting": "https://framer.com/m/Bad-handwriting-7RLRfb.js@I6TKxjBq5bXosmoBhfAG",
+    "AnimationLoader": "https://framer.com/m/Animation-loader-eHagKV.js@ijRh61gfd3rmanud1uxr"
+  }
+}
