@@ -728,27 +728,20 @@ Have fun exploring my little corner of the internet ;)`}
           position: relative;
           width: 100%;
           max-width: 170px;
-          aspect-ratio: 3 / 4;
-          background: #ffffff;
-          padding: 6px;
-          border: 1px solid var(--border-light);
-          box-shadow: var(--shadow-sm);
-          border-radius: 50%;
-          overflow: hidden;
+          aspect-ratio: 712 / 1024;
+          background: transparent;
           transform: rotate(-3deg);
-          transition: transform 0.4s var(--ease-spring), box-shadow 0.4s var(--ease);
+          transition: transform 0.4s var(--ease-spring);
         }
         .postcard-container:hover .postcard-photo-frame {
           transform: rotate(0deg) scale(1.05);
-          box-shadow: var(--shadow-md);
         }
         .postcard-profile-photo {
           width: 100%;
           height: 100%;
-          object-fit: cover;
+          object-fit: contain;
           object-position: center center;
-          border-radius: 50%;
-          background: var(--bg-card);
+          background: transparent;
         }
 
         /* ─── Postcard Container ─── */
@@ -1150,6 +1143,14 @@ Have fun exploring my little corner of the internet ;)`}
           margin-bottom: 30px;
           z-index: 5;
           pointer-events: none;
+        }
+
+        @media (max-width: 768px) {
+          .skills-arc-container {
+            height: 120px;
+            margin-top: -30px;
+            margin-bottom: 10px;
+          }
         }
 
         /* ─── Selected Work Split Layout ─── */

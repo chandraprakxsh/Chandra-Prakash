@@ -152,7 +152,11 @@ function CurvedTextPro({ text = DEFAULT_TEXT, preset = DEFAULT_PRESET, typograph
   const pt = PRESET_TYPO[preset] ?? {};
   const fontFamily = String(font?.fontFamily ?? "Inter, sans-serif");
   const fontStyleV = String(font?.fontStyle ?? "normal");
-  const fontSize = clamp(pt.fontSize != null ? pt.fontSize : parsePx(font?.fontSize) || 28, 4, 400);
+  let baseFontSize = pt.fontSize != null ? pt.fontSize : parsePx(font?.fontSize) || 28;
+  if (debouncedW > 0 && debouncedW < 768) {
+    baseFontSize = Math.max(16, baseFontSize * (debouncedW < 480 ? 0.55 : 0.75));
+  }
+  const fontSize = clamp(baseFontSize, 4, 400);
   const fontWeight = pt.fontWeight != null ? pt.fontWeight : String(font?.fontWeight ?? "600");
   const letterSp = pt.letterSpacing != null ? pt.letterSpacing : parsePx(font?.letterSpacing);
   const resolvedTx = pt.transform ?? textTransform;

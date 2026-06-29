@@ -40,18 +40,20 @@ export default function Contact() {
           </div>
 
           <div className="contact-layout">
-            {/* Form — Framer Envelope Form */}
-            <div className="contact-form-wrap" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'flex-start', minHeight: '450px' }}>
-              <EnvelopeForm
-                title="Send a Message"
-                firstSlotName="name"
-                firstSlotPlaceHolder="Your Name"
-                firstSlotType="text"
-                secondSlotName="email"
-                secondSlotPlaceHolder="Your Email"
-                secondSlotType="email"
-                onSubmit={handleFormSubmit}
-              />
+            {/* Left: Form */}
+            <div className="contact-form-wrap">
+              <div className="envelope-scaler">
+                <EnvelopeForm
+                  title="Send a Message"
+                  firstSlotName="name"
+                  firstSlotPlaceHolder="Your Name"
+                  firstSlotType="text"
+                  secondSlotName="email"
+                  secondSlotPlaceHolder="Your Email"
+                  secondSlotType="email"
+                  onSubmit={handleFormSubmit}
+                />
+              </div>
             </div>
 
             {/* Right: Info */}
@@ -271,11 +273,48 @@ export default function Contact() {
           background: var(--accent-soft);
         }
 
+        .contact-form-wrap {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: flex-start;
+          min-height: 450px;
+          width: 100%;
+        }
+        .envelope-scaler {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          width: 100%;
+          overflow: visible;
+        }
+
         @media (max-width: 900px) {
           .contact-layout { grid-template-columns: 1fr; }
           .contact-info { position: static; }
           .contact-info-links { flex-direction: row; flex-wrap: wrap; }
           .contact-social-link { flex: 1; min-width: 140px; }
+          .contact-form-wrap {
+            align-items: center;
+          }
+        }
+        @media (max-width: 480px) {
+          .envelope-scaler > div {
+            transform: scale(0.85);
+            transform-origin: center center;
+          }
+        }
+        @media (max-width: 400px) {
+          .envelope-scaler > div {
+            transform: scale(0.78);
+            transform-origin: center center;
+          }
+        }
+        @media (max-width: 350px) {
+          .envelope-scaler > div {
+            transform: scale(0.70);
+            transform-origin: center center;
+          }
         }
       `}</style>
     </PageTransition>
