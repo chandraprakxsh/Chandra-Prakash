@@ -36,22 +36,22 @@ const FEATURED_PROJECTS = [
   },
   {
     id: '02',
-    title: 'ResNet-18 Food Classifier',
-    desc: 'Image classification and calorie regression model trained on Food-101 dataset with epoch-wise monitoring.',
-    tags: ['PyTorch', 'ResNet-18', 'Deep Learning'],
-    domain: 'Deep Learning',
-    year: '2025',
+    title: 'Fashion Labs: AI Outfit Recommender',
+    desc: 'FastAPI and React based outfit recommendation engine utilizing deep vision model embeddings for style similarity.',
+    tags: ['PyTorch', 'FastAPI', 'React', 'scikit-learn'],
+    domain: 'AI × Fashion',
+    year: '2026',
     status: 'completed',
     link: '/work',
   },
   {
     id: '03',
-    title: 'Recommendation Engine',
-    desc: 'Personalized recommendation system with similarity-based filtering and an interactive UI. Currently in development.',
-    tags: ['Python', 'ML', 'Algorithms'],
-    domain: 'ML × Systems',
-    year: '2026',
-    status: 'wip',
+    title: 'DeepFake Detection System',
+    desc: 'Deep learning pipeline for detecting deepfakes in digital media by identifying facial artifacts and visual manipulation.',
+    tags: ['PyTorch', 'Computer Vision', 'Deep Learning'],
+    domain: 'AI × Security',
+    year: '2025',
+    status: 'completed',
     link: '/work',
   },
 ]
@@ -607,9 +607,6 @@ Have fun exploring my little corner of the internet ;)`}
                 A curated collection of projects exploring deep learning, computer vision, and interactive web experiences.
                 Each card represents a journey of solving real-world challenges through code, neural architectures, and custom visual design.
               </p>
-              <p className="selected-work-subbody">
-                Click on the active card to view codebases, training logs, and detailed implementation walkthroughs.
-              </p>
               <div className="selected-work-cta-wrap">
                 <Link to="/work" className="btn-primary">
                   view all projects
@@ -639,7 +636,7 @@ Have fun exploring my little corner of the internet ;)`}
                 a curious mind at the<br />intersection of ai &amp; design
               </h2>
               <p className="about-teaser-body">
-                i'm chandra — an ai/ml student who loves turning complex systems into
+                i'm chandra, an ai/ml student who loves turning complex systems into
                 elegant experiences. from training neural networks to building pixel-perfect
                 interfaces, i care about the full stack.
               </p>

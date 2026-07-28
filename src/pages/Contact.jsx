@@ -73,13 +73,15 @@ export default function Contact() {
                     <span className="contact-social-handle">@chandraprakxsh</span>
                   </a>
                   <a
-                    href="#"
-                    className="contact-social-link contact-social-link--disabled"
-                    aria-label="LinkedIn (coming soon)"
+                    href="https://www.linkedin.com/in/chandra-prakash-45313b241/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="contact-social-link"
+                    aria-label="LinkedIn"
                   >
                     <LinkedinIcon />
                     <span className="font-code">[ linkedin ]</span>
-                    <span className="contact-social-handle">coming soon</span>
+                    <span className="contact-social-handle">@chandra-prakash</span>
                   </a>
                 </div>
               </div>
@@ -108,9 +110,9 @@ export default function Contact() {
                   className="contact-resume-btn btn-ghost"
                   disabled
                   title="Coming soon"
-                  aria-label="Resume download — coming soon"
+                  aria-label="Resume download (coming soon)"
                 >
-                  [ download resume ] — soon
+                  [ download resume ] (coming soon)
                 </button>
               </div>
             </aside>

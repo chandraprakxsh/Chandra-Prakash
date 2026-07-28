@@ -87,7 +87,7 @@ export default function About() {
             about<span style={{ color: 'var(--accent)' }}>.</span>
           </h1>
           <p className="about-intro">
-            hi, i'm chandra — an ai & machine learning student from hyderabad, india.
+            chandra prakash, an ai & machine learning student from hyderabad, india.
             i love building intelligent systems and turning complex ideas into clean,
             interactive experiences.
           </p>
@@ -128,7 +128,7 @@ export default function About() {
                 deep learning, computer vision, and building things for the web.
               </p>
               <p>
-                i enjoy the intersection of engineering and aesthetics — from training
+                i enjoy the intersection of engineering and aesthetics, from training
                 neural networks for food recognition to crafting motion-driven portfolio
                 sites that feel alive.
               </p>
@@ -149,7 +149,7 @@ export default function About() {
             <div className="about-edu-card">
               <div className="about-edu-head">
                 <div>
-                  <h2 className="about-edu-degree">B.Tech — Artificial Intelligence &amp; Machine Learning</h2>
+                  <h2 className="about-edu-degree">B.Tech in Artificial Intelligence &amp; Machine Learning</h2>
                   <p className="about-edu-school font-code">// undergraduate program · graduating 2026</p>
                 </div>
                 <div className="about-edu-gpa">

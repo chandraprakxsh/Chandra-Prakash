@@ -172,9 +172,11 @@ export default function Footer() {
               [ gh ]
             </a>
             <a
-              href="#"
+              href="https://www.linkedin.com/in/chandra-prakash-45313b241/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="footer-social-link font-code"
-              aria-label="LinkedIn (coming soon)"
+              aria-label="LinkedIn"
             >
               [ li ]
             </a>
@@ -183,7 +185,7 @@ export default function Footer() {
 
         <div className="footer-bottom">
           <span className="font-code footer-copy">
-            © {year} chandra prakash — all rights reserved
+            © {year} chandra prakash. all rights reserved
           </span>
           <button onClick={toggleTheme} className="theme-toggle font-code" aria-label="Toggle theme">
             [ theme: {theme} ]

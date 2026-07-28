@@ -1,5 +1,5 @@
 /* ============================================================
-   CHANDRA PRAKASH PORTFOLIO — GLOBAL STYLES
+   CHANDRA PRAKASH PORTFOLIO | GLOBAL STYLES
    Design: Editorial Hacker | Warm Cream + Coral Rose
    ============================================================ */
 
@@ -153,10 +153,10 @@ h6 {
 
 /* --- LAYOUT --- */
 .container {
-  width: 100%;
-  max-width: var(--max-w);
-  margin: 0 auto;
-  padding: 0 var(--space-6);
+  width: 100% !important;
+  max-width: var(--max-w) !important;
+  margin: 0 auto !important;
+  padding: 0 var(--space-6) !important;
 }
 
 .section {
@@ -555,7 +555,7 @@ body.cursor-hover .cursor-ring {
 /* --- RESPONSIVE BREAKPOINTS --- */
 @media (max-width: 1024px) {
   .container {
-    padding: 0 var(--space-8);
+    padding: 0 var(--space-8) !important;
   }
 }
 
@@ -565,7 +565,7 @@ body.cursor-hover .cursor-ring {
   }
 
   .container {
-    padding: 0 var(--space-6);
+    padding: 0 var(--space-6) !important;
   }
 
   body {
@@ -585,7 +585,7 @@ body.cursor-hover .cursor-ring {
 
 @media (max-width: 480px) {
   .container {
-    padding: 0 var(--space-4);
+    padding: 0 var(--space-4) !important;
   }
 }
 

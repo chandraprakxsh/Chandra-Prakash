@@ -4,7 +4,7 @@ import Lightspeed from '../framer/Lightspeed'
 /* ─────────────────────────────────────────────────────────────
    Psyduck Konga Easter Egg
    Triggered by: ↑ ↑ ↓ ↓ ← → ← → C P
-   Self-contained React component — all canvas logic inlined.
+   Self-contained React component, all canvas logic inlined.
 ───────────────────────────────────────────────────────────── */
 
 // ── Tuning ────────────────────────────────────────────────────
@@ -215,7 +215,7 @@ function PsyduckKongaActive({ onClose }) {
 
     // Play audio
     if (audio) {
-      audio.volume = 0.7
+      audio.volume = 0.4
       audio.play().catch(() => { })
     }
 
